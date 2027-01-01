@@ -1,1 +1,1 @@
-# These are simply projects that have been created in my SCMS-B Business Analytics (major) or Finance (minor) classes to showcase skills. 
+### Hello! I'm Shuchi, a third year business analytics major and finance minor at Symbiosis Center for Managemenet Studies Bengaluru, pursuing a Bachelor in Business Administration degree. These are simply projects that I have created in my courses in different subjects as classwork, assignments, practice, or simply for components. They intend to show a practical application of the course. 
